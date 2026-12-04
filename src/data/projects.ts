@@ -18,7 +18,8 @@ export const projects: ResearchProject[] = [
     image: "/images/3d-foj-teaser.png", imageAlt: "Noisy inputs above 3D FoJ results for low-dose CT, cryo-electron tomography, and point-cloud denoising.",
     links: [
       { label: "Project page", href: "https://voilalab.github.io/3D-Field-of-Junctions/" },
-      { label: "Paper", href: "https://arxiv.org/abs/2603.02149" },
+      { label: "ECCV paper", href: "https://doi.org/10.1007/978-3-032-37255-0_34" },
+      { label: "arXiv", href: "https://arxiv.org/abs/2603.02149" },
       { label: "Code", href: "https://github.com/voilalab/3D-Field-of-Junctions" },
     ],
     related: { title: "3D Field of Junctions: A Noise-Robust, Training-Free Structural Prior for Low-Dose CT", venue: "VISION Workshop at CVPR 2026", href: "https://vision-workshop-26.github.io/cvpr-2026/" },
